@@ -1,0 +1,26 @@
+{
+  "name": "stock-agent-app",
+  "version": "1.0.0",
+  "description": "基于大模型的A股行情分析Agent应用",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server.js",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "keywords": ["stock", "ai", "agent", "visualization"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "mongoose": "^8.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "openai": "^4.24.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
