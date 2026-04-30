@@ -37,3 +37,15 @@ coverage/
 # misc
 .cache/
 .temp/
+
+# python (industry_news/)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# industry_news runtime artifacts
+industry_news.db
+industry_news/*.db
+industry_news/latest_news.json

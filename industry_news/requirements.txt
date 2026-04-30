@@ -1,0 +1,10 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+feedparser>=6.0
+python-dateutil>=2.8
+python-dotenv>=1.0
+
+# Optional but recommended; provides domestic data coverage.
+# AKShare pulls in pandas + numpy. Comment out for minimal install.
+akshare>=1.12
